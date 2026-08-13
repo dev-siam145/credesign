@@ -1,0 +1,35 @@
+@media (max-width:575.99px){
+    #navbar{
+        background: blue;
+    }
+}
+/* extra small end */
+/* small start */
+@media (min-width:576px) and (max-width:767.99px){
+     #navbar{
+        background: yellow;
+    }
+
+}
+/* small end */
+/* medium start */
+@media (min-width:768px) and (max-width:991.99px){
+    #navbar{
+        background: black;
+    }
+}
+/* medium end */
+/* large start */
+@media (min-width:992px) and (max-width:1199.99px){
+    #navbar{
+        background:pink;
+    }
+}
+/*  large end */
+/* extra large start */
+@media (min-width:1200px) and (max-width:1399.99px){
+    #navbar{
+        background:green;
+    }
+}
+/* extra large end */
